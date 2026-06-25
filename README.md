@@ -1,78 +1,16 @@
-# BloodLink - Blood Bank Management System
+# React + Vite
 
-BloodLink is a complete, production-ready Blood Bank Management System built with a Flask backend and a React (Vite) frontend.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## Tech Stack
-- **Frontend**: ReactJS, Vite, React Router DOM, Axios, Chart.js, Lucide Icons
-- **Backend**: Python, Flask, Flask-RESTful, Flask-SQLAlchemy, Flask-JWT-Extended, Flask-Bcrypt, Flask-Cors
-- **Database**: SQLite (Local)
+Currently, two official plugins are available:
 
-## Features
-- **Authentication**: JWT-based secure login and registration with bcrypt password hashing.
-- **Role-Based Access Control**: ADMIN, DONOR, HOSPITAL roles.
-- **Dashboard**: High-level overview of donors, hospitals, blood units, and request stats with Chart.js visualizations.
-- **Donor Management**: Add, view, edit, and delete donors.
-- **Hospital Management**: Manage registered hospitals and their contact details.
-- **Blood Inventory**: Track available blood units.
-- **Request Management**: Hospitals can request blood; Admins can approve or reject.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Folder Structure
-```
-d:\bloodbankingsystem
-├── backend/
-│   ├── app.py             # Entry point
-│   ├── config.py          # Configuration
-│   ├── database.py        # Database and extensions setup
-│   ├── models/            # SQLAlchemy Models
-│   ├── routes/            # API Endpoints
-│   ├── middleware/        # JWT & Auth Decorators
-│   └── requirements.txt
-└── frontend/
-    ├── src/
-    │   ├── components/    # Reusable UI components
-    │   ├── pages/         # Page views
-    │   ├── services/      # Axios & Auth services
-    │   ├── routes/        # App routing
-    │   ├── index.css      # Global styles
-    │   ├── App.jsx
-    │   └── main.jsx
-    ├── package.json
-    └── vite.config.js
-```
+## React Compiler
 
-## Setup Instructions
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-### 1. Backend Setup
-1. Open a terminal and navigate to `backend/`:
-   ```bash
-   cd backend
-   ```
-2. (Optional) Create a virtual environment:
-   ```bash
-   python -m venv venv
-   venv\Scripts\activate
-   ```
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Run the application (this will auto-create the `bloodlink.db` and the default Admin user):
-   ```bash
-   python app.py
-   ```
-   *Default Admin credentials:*
-   Email: `admin@bloodlink.com`
-   Password: `admin123`
+## Expanding the Oxlint configuration
 
-### 2. Frontend Setup
-1. Open a new terminal and navigate to `frontend/`:
-   ```bash
-   cd frontend
-   ```
-2. Start the Vite dev server:
-   ```bash
-   npm run dev
-   ```
-3. Open your browser to the URL provided (usually `http://localhost:5173`).
-
-Enjoy managing your blood bank with BloodLink!
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
